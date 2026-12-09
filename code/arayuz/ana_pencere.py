@@ -52,7 +52,7 @@ def tl(deger):
 
 
 class Dugme(tk.Label):
-    """Üzerine gelince renk değiştiren düz buton."""
+    
 
     def __init__(self, parent, text, command, bg=TEAL, fg=WHITE, hover=TEAL_D):
         super().__init__(parent, text=text, bg=bg, fg=fg, font=F_BOLD,

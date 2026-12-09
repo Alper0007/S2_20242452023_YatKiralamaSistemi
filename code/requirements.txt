@@ -1,0 +1,1 @@
+# Harici kutuphane gerektirmez. Python 3.10+ ve Tkinter yeterlidir.

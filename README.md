@@ -7,7 +7,7 @@
 | Proje adı | Velaris Yacht Charter Yönetim Sistemi |
 | Ders | MBP 207 Görsel Programlama |
 | Grup | Section 2 / Grup 07 |
-| Grup üyeleri | Alper Özgür (Section 2), Basri Öztürk  (Section 2), Metehan Kavdır 3 (Section 2) |
+| Grup üyeleri | Alper Özgür (Section 2), Basri Öztürk  (Section 2), Metehan Kavdır (Section 2) |
 
 
 ## Projenin Amacı

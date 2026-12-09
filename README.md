@@ -7,10 +7,8 @@
 | Proje adı | Velaris Yacht Charter Yönetim Sistemi |
 | Ders | MBP 207 Görsel Programlama |
 | Grup | Section 2 / Grup 07 |
-| Grup üyeleri | Ad Soyad 1 (Section 2), Ad Soyad 2 (Section 2), Ad Soyad 3 (Section 2) |
-| GitHub deposu | https://github.com/kullanici/velaris-yacht-charter |
+| Grup üyeleri | Alper Özgür (Section 2), Basri Öztürk  (Section 2), Metehan Kavdır 3 (Section 2) |
 
-> Teslimden önce grup numarası, üye adları, section bilgileri ve GitHub bağlantısı kendi grubunuzla güncellenmelidir.
 
 ## Projenin Amacı
 
